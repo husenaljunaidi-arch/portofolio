@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Hussein Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">The Portofolio Of Hussein.</a>
+    <ul class="nav-links">
+      <li><a href="about.html">Tentang</a></li>
+      <li><a href="skills.html">Keahlian</a></li>
+      <li><a href="work.html">Proyek</a></li>
+      <li><a href="contact.html" class="active">Kontak</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn">☰</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="about.html">Tentang</a>
+    <a href="skills.html">Keahlian</a>
+    <a href="work.html">Proyek</a>
+    <a href="contact.html">Kontak</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="ghost-text">
+      <span>Kolaborasi.</span>
+      <span>Proyek Baru.</span>
+    </div>
+    <div class="page-hero-num">04 / Contact</div>
+    <div class="page-hero-inner">
+      <div class="section-label">Kontak</div>
+      <h1>Mari <em class="em-gold">Berkolaborasi</em>.</h1>
+      <p>Punya proyek menarik? Saya siap mendengar — respons dalam 24 jam.</p>
+    </div>
+    <div class="page-hero-dots">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="contact-section">
+    <div class="contact-left">
+      <div class="section-label">Hubungi Saya</div>
+      <h2>Mulai <em class="em-pink">percakapan</em>.</h2>
+      <p>Terbuka untuk proyek freelance, kolaborasi, maupun full-time. Respons dalam 24 jam.</p>
+
+      <div class="ci-list">
+        <div class="ci-item">
+          <span class="ci-label">Email</span>
+          <span class="ci-value"><a href="mailto:husseinganteng@email.com">husseinganteng@email.com</a></span>
+        </div>
+        <div class="ci-item">
+          <span class="ci-label">Lokasi</span>
+          <span class="ci-value">Sidoarjo, Jawa Timur</span>
+        </div>
+        <div class="ci-item">
+          <span class="ci-label">Status</span>
+          <span class="ci-value"><span class="dot-green"></span>Available for work</span>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="#" class="social-btn">GitHub</a>
+        <a href="#" class="social-btn">LinkedIn</a>
+        <a href="#" class="social-btn">Instagram</a>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label>Nama</label>
+          <input type="text" placeholder="Nama lengkap kamu" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="email@kamu.com" required />
+        </div>
+        <div class="form-group">
+          <label>Pesan</label>
+          <textarea rows="5" placeholder="Ceritakan proyekmu..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Kirim Pesan →</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <span>✅</span>
+        <p>Pesan terkirim! Saya akan segera merespons.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Hussein Portfolio</span>
+    <span>Dibuat dengan ♥ di Sidoarjo, Jawa Timur</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
